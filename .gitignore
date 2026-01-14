@@ -1,0 +1,11 @@
+# Python Umgebung
+.venv
+__pycache__
+
+# Mac Systemdateien
+.DS_Store
+
+# Projektdaten & Artefakte
+data/
+model.pth
+.gradio/
